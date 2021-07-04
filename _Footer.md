@@ -1,0 +1,1 @@
+![](https://github.com/vito1211/markdown-practice-/blob/main/spectrum%20iq%20infusion%20system.png)
